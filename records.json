@@ -1,0 +1,1680 @@
+﻿[
+  {
+    "n": {
+      "identity": 0,
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "Email": "hang61350@gmail.com",
+        "Address": "144 Lý Thường Kiệt, Phường 4, Gò Vấp, Thành phố Hồ Chí Minh",
+        "PersonID": 1,
+        "Phone": "0328751042",
+        "Gender": "Nữ",
+        "Name": "Nguyễn Thị Hằng",
+        "BirthDate": "2003-02-08"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:0"
+    }
+  },
+  {
+    "n": {
+      "identity": 1,
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "Email": "chicong123@gmail.com",
+        "PersonID": 2,
+        "Address": "456 Nguyễn Đỗ Cung, Tây Thạnh, Tân Phú, Thành phố Hồ Chí Minh",
+        "Phone": "0328436536",
+        "Gender": "Nam",
+        "Name": "Trần Chí Công",
+        "BirthDate": "2003-03-25"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:1"
+    }
+  },
+  {
+    "n": {
+      "identity": 2,
+      "labels": [
+        "Person"
+      ],
+      "properties": {
+        "Email": "admin@gmail.com",
+        "PersonID": 3,
+        "Address": "789 Nguyễn Kiệm, Phường 4, Gò Vấp, Thành phố Hồ Chí Minh",
+        "Phone": "0328556042",
+        "Gender": "Nam",
+        "Name": "Admin",
+        "BirthDate": "2003-01-01"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:2"
+    }
+  },
+  {
+    "n": {
+      "identity": 3,
+      "labels": [
+        "Account"
+      ],
+      "properties": {
+        "Role": "Customer",
+        "AccountID": 1,
+        "Username": "hang",
+        "Password": "123456"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:3"
+    }
+  },
+  {
+    "n": {
+      "identity": 4,
+      "labels": [
+        "Account"
+      ],
+      "properties": {
+        "Role": "Customer",
+        "AccountID": 2,
+        "Username": "chicong",
+        "Password": "123456"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:4"
+    }
+  },
+  {
+    "n": {
+      "identity": 5,
+      "labels": [
+        "Account"
+      ],
+      "properties": {
+        "Role": "Admin",
+        "AccountID": 3,
+        "Username": "admin",
+        "Password": "123456"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:5"
+    }
+  },
+  {
+    "n": {
+      "identity": 6,
+      "labels": [
+        "Category"
+      ],
+      "properties": {
+        "CategoryID": 1,
+        "Name": "Trái cây theo mùa"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:6"
+    }
+  },
+  {
+    "n": {
+      "identity": 7,
+      "labels": [
+        "Category"
+      ],
+      "properties": {
+        "CategoryID": 2,
+        "Name": "Rau củ quả"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:7"
+    }
+  },
+  {
+    "n": {
+      "identity": 8,
+      "labels": [
+        "Category"
+      ],
+      "properties": {
+        "CategoryID": 3,
+        "Name": "Tươi sống"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:8"
+    }
+  },
+  {
+    "n": {
+      "identity": 9,
+      "labels": [
+        "Category"
+      ],
+      "properties": {
+        "CategoryID": 4,
+        "Name": "Thực phẩm chế biến sẵn"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:9"
+    }
+  },
+  {
+    "n": {
+      "identity": 10,
+      "labels": [
+        "Category"
+      ],
+      "properties": {
+        "CategoryID": 5,
+        "Name": "Thực phẩm khô"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:10"
+    }
+  },
+  {
+    "n": {
+      "identity": 11,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Hàn Quốc",
+        "ExpirationDate": "2024-12-31",
+        "Price": 435000,
+        "ImageID": [
+          "T001.jpg",
+          "T002.jpg",
+          "T003.jpg"
+        ],
+        "ProductID": 1,
+        "Unit": "kg",
+        "Name": "Dâu Tuyết Hàn Quốc 330g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:11"
+    }
+  },
+  {
+    "n": {
+      "identity": 12,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Mỹ",
+        "ExpirationDate": "2024-10-15",
+        "Price": 139000,
+        "ImageID": [
+          "T004.jpg",
+          "T005.jpg",
+          "T006.jpg"
+        ],
+        "ProductID": 2,
+        "Unit": "kg",
+        "Name": "Táo Xanh Grany Smith Hữu Cơ 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:12"
+    }
+  },
+  {
+    "n": {
+      "identity": 13,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Thổ Nhĩ Kỳ",
+        "ExpirationDate": "2025-01-10",
+        "Price": 435000,
+        "ImageID": [
+          "T007.jpg",
+          "T008.jpg",
+          "T009.jpg"
+        ],
+        "ProductID": 3,
+        "Unit": "kg",
+        "Name": "Lựu Đỏ Nhập Khẩu 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:13"
+    }
+  },
+  {
+    "n": {
+      "identity": 14,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-11-20",
+        "Price": 390000,
+        "ImageID": [
+          "R001.jpg",
+          "R002.jpg",
+          "R003.jpg"
+        ],
+        "ProductID": 4,
+        "Unit": "kg",
+        "Name": "Bông Atiso Tươi Hữu Cơ loại 1"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:14"
+    }
+  },
+  {
+    "n": {
+      "identity": 15,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "New Zealand",
+        "ExpirationDate": "2025-01-10",
+        "Price": 158000,
+        "ImageID": [
+          "T010.jpg",
+          "T011.jpg",
+          "T012.jpg"
+        ],
+        "ProductID": 5,
+        "Unit": "kg",
+        "Name": "Táo Queen Organic New Zealand 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:15"
+    }
+  },
+  {
+    "n": {
+      "identity": 16,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 45000,
+        "ImageID": [
+          "T013.jpg",
+          "T014.jpg",
+          "T015.jpg"
+        ],
+        "ProductID": 6,
+        "Unit": "kg",
+        "Name": "Chuối Laba Loại 1 Org 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:16"
+    }
+  },
+  {
+    "n": {
+      "identity": 17,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 115000,
+        "ImageID": [
+          "T016.jpg",
+          "T017.jpg",
+          "T018.jpg"
+        ],
+        "ProductID": 7,
+        "Unit": "kg",
+        "Name": "Chôm chôm Thái 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:17"
+    }
+  },
+  {
+    "n": {
+      "identity": 18,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 105000,
+        "ImageID": [
+          "T019.jpg",
+          "T020.jpg",
+          "T021.jpg"
+        ],
+        "ProductID": 8,
+        "Unit": "kg",
+        "Name": "Cam Trứng Hữu Cơ 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:18"
+    }
+  },
+  {
+    "n": {
+      "identity": 19,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 169000,
+        "ImageID": [
+          "T022.jpg",
+          "T023.jpg",
+          "T024.jpg"
+        ],
+        "ProductID": 9,
+        "Unit": "kg",
+        "Name": "Bơ Cuba 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:19"
+    }
+  },
+  {
+    "n": {
+      "identity": 20,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 260000,
+        "ImageID": [
+          "T025.jpg",
+          "T026.jpg",
+          "T027.jpg"
+        ],
+        "ProductID": 10,
+        "Unit": "kg",
+        "Name": "Sầu Riêng Chuồng Bò 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:20"
+    }
+  },
+  {
+    "n": {
+      "identity": 21,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 145000,
+        "ImageID": [
+          "T028.jpg",
+          "T029.jpg",
+          "T030.jpg"
+        ],
+        "ProductID": 11,
+        "Unit": "kg",
+        "Name": "Na Thái Nữ Hoàng (Mãng Cầu Thái) canh tác vi sinh 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:21"
+    }
+  },
+  {
+    "n": {
+      "identity": 22,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 39000,
+        "ImageID": [
+          "R004.jpg",
+          "R005.jpg",
+          "R006.jpg"
+        ],
+        "ProductID": 12,
+        "Unit": "kg",
+        "Name": "Cà chua beef hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:22"
+    }
+  },
+  {
+    "n": {
+      "identity": 23,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 58500,
+        "ImageID": [
+          "R007.jpg",
+          "R008.jpg",
+          "R009.jpg"
+        ],
+        "ProductID": 13,
+        "Unit": "kg",
+        "Name": "Bông cải xanh baby hữu cơ 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:23"
+    }
+  },
+  {
+    "n": {
+      "identity": 24,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 45000,
+        "ImageID": [
+          "R010.jpg",
+          "R011.jpg",
+          "R012.jpg"
+        ],
+        "ProductID": 14,
+        "Unit": "kg",
+        "Name": "Khổ qua hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:24"
+    }
+  },
+  {
+    "n": {
+      "identity": 25,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 38000,
+        "ImageID": [
+          "R013.jpg",
+          "R014.jpg",
+          "R015.jpg"
+        ],
+        "ProductID": 15,
+        "Unit": "kg",
+        "Name": "Đọt rau lang hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:25"
+    }
+  },
+  {
+    "n": {
+      "identity": 26,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 56700,
+        "ImageID": [
+          "R016.jpg",
+          "R017.jpg",
+          "R018.jpg"
+        ],
+        "ProductID": 16,
+        "Unit": "kg",
+        "Name": "Cà chua bee ngọt hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:26"
+    }
+  },
+  {
+    "n": {
+      "identity": 27,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 37500,
+        "ImageID": [
+          "R019.jpg",
+          "R020.jpg",
+          "R021.jpg"
+        ],
+        "ProductID": 17,
+        "Unit": "kg",
+        "Name": "Đậu cove hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:27"
+    }
+  },
+  {
+    "n": {
+      "identity": 28,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 43500,
+        "ImageID": [
+          "R022.jpg",
+          "R023.jpg",
+          "R024.jpg"
+        ],
+        "ProductID": 18,
+        "Unit": "kg",
+        "Name": "Cải bó xôi hữu cơ - 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:28"
+    }
+  },
+  {
+    "n": {
+      "identity": 29,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 62500,
+        "ImageID": [
+          "R025.jpg",
+          "R026.jpg",
+          "R027.jpg"
+        ],
+        "ProductID": 19,
+        "Unit": "kg",
+        "Name": "Cải kale hữu cơ-250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:29"
+    }
+  },
+  {
+    "n": {
+      "identity": 30,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 34500,
+        "ImageID": [
+          "R028.jpg",
+          "R029.jpg",
+          "R030.jpg"
+        ],
+        "ProductID": 20,
+        "Unit": "kg",
+        "Name": "Bí ngòi xanh hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:30"
+    }
+  },
+  {
+    "n": {
+      "identity": 31,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 33000,
+        "ImageID": [
+          "R031.jpg",
+          "R032.jpg",
+          "R033.jpg"
+        ],
+        "ProductID": 21,
+        "Unit": "kg",
+        "Name": "Ngò tây lá xoăn hữu cơ - 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:31"
+    }
+  },
+  {
+    "n": {
+      "identity": 32,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 18500,
+        "ImageID": [
+          "R034.jpg",
+          "R035.jpg",
+          "R036.jpg"
+        ],
+        "ProductID": 22,
+        "Unit": "kg",
+        "Name": "Củ nghệ tươi hữu cơ - 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:32"
+    }
+  },
+  {
+    "n": {
+      "identity": 33,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 59000,
+        "ImageID": [
+          "R037.jpg",
+          "R038.jpg",
+          "R039.jpg"
+        ],
+        "ProductID": 23,
+        "Unit": "kg",
+        "Name": "Đậu hà lan non nguyên trái organik khay 200g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:33"
+    }
+  },
+  {
+    "n": {
+      "identity": 34,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 39000,
+        "ImageID": [
+          "R040.jpg",
+          "R041.jpg",
+          "R042.jpg"
+        ],
+        "ProductID": 24,
+        "Unit": "kg",
+        "Name": "Hành tím hữu cơ 200g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:34"
+    }
+  },
+  {
+    "n": {
+      "identity": 35,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 95000,
+        "ImageID": [
+          "R043.jpg",
+          "R044.jpg",
+          "R045.jpg"
+        ],
+        "ProductID": 25,
+        "Unit": "kg",
+        "Name": "Đậu nành slb đông lạnh 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:35"
+    }
+  },
+  {
+    "n": {
+      "identity": 36,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 59700,
+        "ImageID": [
+          "R046.jpg",
+          "R047.jpg",
+          "R048.jpg"
+        ],
+        "ProductID": 26,
+        "Unit": "kg",
+        "Name": "Chanh vàng - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:36"
+    }
+  },
+  {
+    "n": {
+      "identity": 37,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 47250,
+        "ImageID": [
+          "R049.jpg",
+          "R050.jpg",
+          "R051.jpg"
+        ],
+        "ProductID": 27,
+        "Unit": "kg",
+        "Name": "Cà chua trái cây cherry vàng hữu cơ 250gram"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:37"
+    }
+  },
+  {
+    "n": {
+      "identity": 38,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 44000,
+        "ImageID": [
+          "R052.jpg",
+          "R053.jpg",
+          "R054.jpg"
+        ],
+        "ProductID": 28,
+        "Unit": "kg",
+        "Name": "Bắp ngọt hữu cơ 500gr"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:38"
+    }
+  },
+  {
+    "n": {
+      "identity": 39,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 57500,
+        "ImageID": [
+          "R055.jpg",
+          "R056.jpg",
+          "R057.jpg"
+        ],
+        "ProductID": 29,
+        "Unit": "kg",
+        "Name": "Bí đao hữu cơ - 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:39"
+    }
+  },
+  {
+    "n": {
+      "identity": 40,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 27200,
+        "ImageID": [
+          "R058.jpg",
+          "R059.jpg",
+          "R060.jpg"
+        ],
+        "ProductID": 30,
+        "Unit": "kg",
+        "Name": "Lá hương thảo 50g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:40"
+    }
+  },
+  {
+    "n": {
+      "identity": 41,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 38000,
+        "ImageID": [
+          "R061.jpg",
+          "R062.jpg",
+          "R063.jpg"
+        ],
+        "ProductID": 31,
+        "Unit": "kg",
+        "Name": "Đậu bắp hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:41"
+    }
+  },
+  {
+    "n": {
+      "identity": 42,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 80000,
+        "ImageID": [
+          "R064.jpg",
+          "R065.jpg",
+          "R066.jpg"
+        ],
+        "ProductID": 32,
+        "Unit": "kg",
+        "Name": "Tỏi tép hữu cơ - 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:42"
+    }
+  },
+  {
+    "n": {
+      "identity": 43,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2024-10-25",
+        "Price": 49000,
+        "ImageID": [
+          "R067.jpg",
+          "R068.jpg",
+          "R069.jpg"
+        ],
+        "ProductID": 33,
+        "Unit": "kg",
+        "Name": "Su su hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:43"
+    }
+  },
+  {
+    "n": {
+      "identity": 44,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 79500,
+        "ImageID": [
+          "R067.jpg",
+          "R068.jpg",
+          "R069.jpg"
+        ],
+        "ProductID": 34,
+        "Unit": "kg",
+        "Name": "Su hào hữu cơ - 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:44"
+    }
+  },
+  {
+    "n": {
+      "identity": 45,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 27600,
+        "ImageID": [
+          "R070.jpg",
+          "R071.jpg",
+          "R072.jpg"
+        ],
+        "ProductID": 35,
+        "Unit": "kg",
+        "Name": "Sả cây hữu cơ - 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:45"
+    }
+  },
+  {
+    "n": {
+      "identity": 46,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 187000,
+        "ImageID": [
+          "R073.jpg",
+          "R074.jpg",
+          "R075.jpg"
+        ],
+        "ProductID": 36,
+        "Unit": "kg",
+        "Name": "Rong nho tách nước oki budo nhật bản - 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:46"
+    }
+  },
+  {
+    "n": {
+      "identity": 47,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 44250,
+        "ImageID": [
+          "R076.jpg",
+          "R077.jpg",
+          "R078.jpg"
+        ],
+        "ProductID": 37,
+        "Unit": "kg",
+        "Name": "Rau thơm hỗn hợp hữu cơ - 150g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:47"
+    }
+  },
+  {
+    "n": {
+      "identity": 48,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 18500,
+        "ImageID": [
+          "R079.jpg",
+          "R080.jpg",
+          "R081.jpg"
+        ],
+        "ProductID": 38,
+        "Unit": "kg",
+        "Name": "Rau tía tô hữu cơ - 50g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:48"
+    }
+  },
+  {
+    "n": {
+      "identity": 49,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 27000,
+        "ImageID": [
+          "R082.jpg",
+          "R083.jpg",
+          "R084.jpg"
+        ],
+        "ProductID": 39,
+        "Unit": "kg",
+        "Name": "Rau thì là hữu cơ 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:49"
+    }
+  },
+  {
+    "n": {
+      "identity": 50,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 13500,
+        "ImageID": [
+          "R085.jpg",
+          "R086.jpg",
+          "R087.jpg"
+        ],
+        "ProductID": 40,
+        "Unit": "kg",
+        "Name": "Rau kinh giới hữu cơ - 50g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:50"
+    }
+  },
+  {
+    "n": {
+      "identity": 51,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 13200,
+        "ImageID": [
+          "R088.jpg",
+          "R089.jpg",
+          "R090.jpg"
+        ],
+        "ProductID": 41,
+        "Unit": "kg",
+        "Name": "Rau diếp cá hữu cơ - 50g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:51"
+    }
+  },
+  {
+    "n": {
+      "identity": 52,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 46500,
+        "ImageID": [
+          "R091.jpg",
+          "R092.jpg",
+          "R093.jpg"
+        ],
+        "ProductID": 42,
+        "Unit": "kg",
+        "Name": "Rau cải mầm hữu cơ - 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:52"
+    }
+  },
+  {
+    "n": {
+      "identity": 53,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 134000,
+        "ImageID": [
+          "S001.jpg",
+          "S001.jpg",
+          "S002.jpg"
+        ],
+        "ProductID": 43,
+        "Unit": "kg",
+        "Name": "TÔM ĐẤT THIÊN NHIÊN CẮT ĐẦU 300G"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:53"
+    }
+  },
+  {
+    "n": {
+      "identity": 54,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 184000,
+        "ImageID": [
+          "S004.jpg",
+          "S005.jpg",
+          "S006.jpg"
+        ],
+        "ProductID": 44,
+        "Unit": "kg",
+        "Name": "CÁ CHẼM NƯỚC LỢ CẮT VIÊN GÓI 300G"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:54"
+    }
+  },
+  {
+    "n": {
+      "identity": 55,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 190000,
+        "ImageID": [
+          "S007.jpg",
+          "S008.jpg",
+          "S009.jpg"
+        ],
+        "ProductID": 45,
+        "Unit": "kg",
+        "Name": "Cá chép cắt khoanh 0.5kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:55"
+    }
+  },
+  {
+    "n": {
+      "identity": 56,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 184000,
+        "ImageID": [
+          "S010.jpg",
+          "S011.jpg",
+          "S012.jpg"
+        ],
+        "ProductID": 46,
+        "Unit": "kg",
+        "Name": "Cá Đối Rừng Ngập Mặn 450g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:56"
+    }
+  },
+  {
+    "n": {
+      "identity": 57,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 254000,
+        "ImageID": [
+          "S013.jpg",
+          "S014.jpg",
+          "S015.jpg"
+        ],
+        "ProductID": 47,
+        "Unit": "kg",
+        "Name": "Cá Nâu Nước Lợ 450g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:57"
+    }
+  },
+  {
+    "n": {
+      "identity": 58,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 199000,
+        "ImageID": [
+          "S016.jpg",
+          "S017.jpg",
+          "S018.jpg"
+        ],
+        "ProductID": 48,
+        "Unit": "kg",
+        "Name": "Cá lóc thiên nhiên nước lợ nguyên con - 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:58"
+    }
+  },
+  {
+    "n": {
+      "identity": 59,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 245000,
+        "ImageID": [
+          "S019.jpg",
+          "S020.jpg",
+          "S021.jpg"
+        ],
+        "ProductID": 49,
+        "Unit": "kg",
+        "Name": "Cá kèo thiên nhiên làm sạch NGR gói 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:59"
+    }
+  },
+  {
+    "n": {
+      "identity": 60,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 199000,
+        "ImageID": [
+          "S022.jpg",
+          "S023.jpg",
+          "S024.jpg"
+        ],
+        "ProductID": 50,
+        "Unit": "kg",
+        "Name": "Cá hanh nước lợ 450g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:60"
+    }
+  },
+  {
+    "n": {
+      "identity": 61,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 47000,
+        "ImageID": [
+          "C001.jpg",
+          "C002.jpg",
+          "C003.jpg"
+        ],
+        "ProductID": 51,
+        "Unit": "kg",
+        "Name": "Bánh hỏi gạo lứt hữu cơ Bích Chi 200g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:61"
+    }
+  },
+  {
+    "n": {
+      "identity": 62,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 145000,
+        "ImageID": [
+          "C004.jpg",
+          "C005.jpg",
+          "C006.jpg"
+        ],
+        "ProductID": 52,
+        "Unit": "kg",
+        "Name": "Bánh Lọc Quế Lâm túi 20 cái"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:62"
+    }
+  },
+  {
+    "n": {
+      "identity": 63,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 134000,
+        "ImageID": [
+          "C007.jpg",
+          "C008.jpg",
+          "C009.jpg"
+        ],
+        "ProductID": 53,
+        "Unit": "kg",
+        "Name": "Bánh mỳ hữu cơ sottolestelle 400g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:63"
+    }
+  },
+  {
+    "n": {
+      "identity": 64,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 45000,
+        "ImageID": [
+          "C010.jpg",
+          "C011.jpg",
+          "C012.jpg"
+        ],
+        "ProductID": 54,
+        "Unit": "kg",
+        "Name": "Bánh phở tươi - 1kg"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:64"
+    }
+  },
+  {
+    "n": {
+      "identity": 65,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 74000,
+        "ImageID": [
+          "C013.jpg",
+          "C014.jpg",
+          "C015.jpg"
+        ],
+        "ProductID": 55,
+        "Unit": "kg",
+        "Name": "Bánh phồng tôm TTP 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:65"
+    }
+  },
+  {
+    "n": {
+      "identity": 66,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 45000,
+        "ImageID": [
+          "C016.jpg",
+          "C017.jpg",
+          "C018.jpg"
+        ],
+        "ProductID": 56,
+        "Unit": "kg",
+        "Name": "Bánh tráng gạo lứt hữu cơ Bích Chi 200g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:66"
+    }
+  },
+  {
+    "n": {
+      "identity": 67,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 40000,
+        "ImageID": [
+          "C019.jpg",
+          "C020.jpg",
+          "C021.jpg"
+        ],
+        "ProductID": 57,
+        "Unit": "kg",
+        "Name": "Bánh tráng trắng hữu cơ Bích Chi 200g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:67"
+    }
+  },
+  {
+    "n": {
+      "identity": 68,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 55000,
+        "ImageID": [
+          "K001.jpg",
+          "K002.jpg",
+          "K003.jpg"
+        ],
+        "ProductID": 58,
+        "Unit": "kg",
+        "Name": "Baking soda (muối nở) Radiant Whole Food 500g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:68"
+    }
+  },
+  {
+    "n": {
+      "identity": 69,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 28000,
+        "ImageID": [
+          "K004.jpg",
+          "K005.jpg",
+          "K006.jpg"
+        ],
+        "ProductID": 59,
+        "Unit": "kg",
+        "Name": "Bánh Gạo Hữu Cơ Hoa Nắng Vị Nguyên Bản 70g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:69"
+    }
+  },
+  {
+    "n": {
+      "identity": 70,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 89000,
+        "ImageID": [
+          "K007.jpg",
+          "K008.jpg",
+          "K009.jpg"
+        ],
+        "ProductID": 60,
+        "Unit": "kg",
+        "Name": "Bánh gạo lứt Homnin hữu cơ Lumlum 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:70"
+    }
+  },
+  {
+    "n": {
+      "identity": 71,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 89000,
+        "ImageID": [
+          "K010.jpg",
+          "K011.jpg",
+          "K012.jpg"
+        ],
+        "ProductID": 61,
+        "Unit": "kg",
+        "Name": "Bánh gạo lứt Jasmine hữu cơ 100g Lumlum - 100g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:71"
+    }
+  },
+  {
+    "n": {
+      "identity": 72,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 186000,
+        "ImageID": [
+          "K013.jpg",
+          "K014.jpg",
+          "K015.jpg"
+        ],
+        "ProductID": 62,
+        "Unit": "kg",
+        "Name": "Bánh ngũ cốc thanh Annies organic Chewy Ganola Bars 151g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:72"
+    }
+  },
+  {
+    "n": {
+      "identity": 73,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 186000,
+        "ImageID": [
+          "K016.jpg",
+          "K017.jpg",
+          "K018.jpg"
+        ],
+        "ProductID": 63,
+        "Unit": "kg",
+        "Name": "Bánh ngũ cốc thanh Annies organic Chewy Ganola Bars, chocolate chip 151g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:73"
+    }
+  },
+  {
+    "n": {
+      "identity": 74,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 149000,
+        "ImageID": [
+          "K019.jpg",
+          "K020.jpg",
+          "K021.jpg"
+        ],
+        "ProductID": 64,
+        "Unit": "kg",
+        "Name": "Bánh quy hạt kê hữu cơ cho bé Sottolestelle 250g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:74"
+    }
+  },
+  {
+    "n": {
+      "identity": 75,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 144000,
+        "ImageID": [
+          "K022.jpg",
+          "K023.jpg",
+          "K024.jpg"
+        ],
+        "ProductID": 65,
+        "Unit": "kg",
+        "Name": "Bánh quy táo cà rốt hữu cơ cho bé Sottolestelle 300g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:75"
+    }
+  },
+  {
+    "n": {
+      "identity": 76,
+      "labels": [
+        "Product"
+      ],
+      "properties": {
+        "Origin": "Việt Nam",
+        "ExpirationDate": "2025-01-10",
+        "Price": 105000,
+        "ImageID": [
+          "K025.jpg",
+          "K026.jpg",
+          "K027.jpg"
+        ],
+        "ProductID": 66,
+        "Unit": "kg",
+        "Name": "Bắp ngô ngọt hữu cơ Luce 340g"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:76"
+    }
+  },
+  {
+    "n": {
+      "identity": 77,
+      "labels": [
+        "Store"
+      ],
+      "properties": {
+        "Address": "123 Nguyễn Trãi, Hà Nội",
+        "StoreID": 1,
+        "email": "oraganic@gmail.com",
+        "Hotline": "0123 456 789",
+        "Name": "Oraganic Store 1"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:77"
+    }
+  },
+  {
+    "n": {
+      "identity": 78,
+      "labels": [
+        "Store"
+      ],
+      "properties": {
+        "Address": "456 Hai Bà Trưng, Hồ Chí Minh",
+        "StoreID": 2,
+        "email": "oraganic@gmail.com",
+        "Hotline": "0987 654 321",
+        "Name": "Oraganic Store 2"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:78"
+    }
+  },
+  {
+    "n": {
+      "identity": 79,
+      "labels": [
+        "Order"
+      ],
+      "properties": {
+        "DeliveryDate": "2024-10-03",
+        "TotalAmount": 870000,
+        "OrderID": 1,
+        "OrderDate": "2024-10-01"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:79"
+    }
+  },
+  {
+    "n": {
+      "identity": 80,
+      "labels": [
+        "Order"
+      ],
+      "properties": {
+        "DeliveryDate": "2024-10-07",
+        "TotalAmount": 695000,
+        "OrderID": 2,
+        "OrderDate": "2024-10-05"
+      },
+      "elementId": "4:1879d7ed-64b2-44d4-a51d-1d13a9505870:80"
+    }
+  }
+]

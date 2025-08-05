@@ -1,0 +1,39 @@
+StoreID,Name,Address,Email,Hotline
+1,Oraganic Store 1,123 Nguyễn Trãi, Hà Nội,oraganic@gmail.com,0123 456 789
+2,Oraganic Store 2,456 Hai Bà Trưng, Hồ Chí Minh,oraganic@gmail.com,0987 654 321
+3,Oraganic Store 3,789 Lê Lợi, Đà Nẵng,oraganic@gmail.com,0909 123 456
+4,Oraganic Store 4,321 Phan Chu Trinh, Cần Thơ,oraganic@gmail.com,0981 234 567
+5,Oraganic Store 5,654 Võ Thị Sáu, Huế,oraganic@gmail.com,0912 345 678
+6,Oraganic Store 6,987 Trần Hưng Đạo, Hải Phòng,oraganic@gmail.com,0978 654 321
+7,Oraganic Store 7,123 Lý Thường Kiệt, Nha Trang,oraganic@gmail.com,0933 987 654
+8,Organic Store 8,111 Đinh Tiên Hoàng, Đà Nẵng,organic8@gmail.com,0901 111 222
+9,Organic Store 9,222 Trần Bình Trọng, Hà Nội,organic9@gmail.com,0902 222 333
+10,Organic Store 10,333 Phạm Ngọc Thạch, Hồ Chí Minh,organic10@gmail.com,0903 333 444
+11,Organic Store 11,444 Lê Thị Hồng Gấm, Cần Thơ,organic11@gmail.com,0904 444 555
+12,Organic Store 12,555 Nguyễn Thị Minh Khai, Huế,organic12@gmail.com,0905 555 666
+13,Organic Store 13,666 Đường Lê Duẩn, Hải Phòng,organic13@gmail.com,0906 666 777
+14,Organic Store 14,777 Hoàng Diệu, Nha Trang,organic14@gmail.com,0907 777 888
+15,Organic Store 15,888 Đường Hồng Bàng, Đà Nẵng,organic15@gmail.com,0908 888 999
+16,Organic Store 16,999 Đường Lê Lợi, Hồ Chí Minh,organic16@gmail.com,0909 999 000
+17,Organic Store 17,1234 Nguyễn Huệ, Hà Nội,organic17@gmail.com,0910 111 222
+18,Organic Store 18,555 Đường Phú Nhuận, Hồ Chí Minh,organic18@gmail.com,0911 222 333
+19,Organic Store 19,666 Đường Đinh Bộ Lĩnh, Hà Nội,organic19@gmail.com,0912 333 444
+20,Organic Store 20,777 Đường Lê Văn Sỹ, Đà Nẵng,organic20@gmail.com,0913 444 555
+21,Organic Store 21,888 Đường Nguyễn Tất Thành, Cần Thơ,organic21@gmail.com,0914 555 666
+22,Organic Store 22,999 Đường Trần Hưng Đạo, Huế,organic22@gmail.com,0915 666 777
+23,Organic Store 23,123 Đường Hùng Vương, Hải Phòng,organic23@gmail.com,0916 777 888
+24,Organic Store 24,234 Đường Nguyễn Thị Minh Khai, Nha Trang,organic24@gmail.com,0917 888 999
+25,Organic Store 25,345 Đường Lê Quý Đôn, Đà Nẵng,organic25@gmail.com,0918 999 000
+26,Organic Store 26,456 Đường Lê Văn Lương, Hồ Chí Minh,organic26@gmail.com,0919 111 222
+27,Organic Store 27,567 Đường Phan Đình Phùng, Hà Nội,organic27@gmail.com,0920 222 333
+28,Organic Store 28,678 Đường Lê Văn Khương, Hồ Chí Minh,organic28@gmail.com,0921 333 444
+29,Organic Store 29,789 Đường Phạm Văn Đồng, Hà Nội,organic29@gmail.com,0922 444 555
+30,Organic Store 30,890 Đường Trường Sa, Đà Nẵng,organic30@gmail.com,0923 555 666
+31,Organic Store 31,901 Đường Nguyễn Thái Bình, Cần Thơ,organic31@gmail.com,0924 666 777
+32,Organic Store 32,123 Đường Nguyễn Hữu Thọ, Huế,organic32@gmail.com,0925 777 888
+33,Organic Store 33,234 Đường Lê Hồng Phong, Hải Phòng,organic33@gmail.com,0926 888 999
+34,Organic Store 34,345 Đường Hồng Bàng, Nha Trang,organic34@gmail.com,0927 999 000
+35,Organic Store 35,456 Đường Ngô Gia Tự, Đà Nẵng,organic35@gmail.com,0928 111 222
+36,Organic Store 36,567 Đường Nguyễn Đình Chiểu, Hồ Chí Minh,organic36@gmail.com,0929 222 333
+37,Organic Store 37,678 Đường Tôn Đức Thắng, Hà Nội,organic37@gmail.com,0930 333
+
